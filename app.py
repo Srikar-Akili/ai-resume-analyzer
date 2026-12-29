@@ -10,7 +10,7 @@ st.write("Upload your resume (PDF) and paste a job description to see how well y
 # Two-column layout for clean UI
 col1, col2 = st.columns(2)
 
-with col1:git 
+with col1:
     uploaded_file = st.file_uploader("Upload your Resume (PDF)", type=["pdf"])
 
 with col2:
